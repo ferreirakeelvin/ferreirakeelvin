@@ -1,5 +1,5 @@
 # Kelvin Ferreira
-Infraestrutura de Redes (TCP/IP) | Linux (Debian/Rocky) & Windows Server AD | Monitoramento Zabbix & Grafana | Observabilidade & Segurança Operacional**
+**Infraestrutura de Redes (TCP/IP) | Linux (Debian/Rocky) & Windows Server AD | Monitoramento Zabbix & Grafana | Observabilidade & Segurança Operacional**
 
 Estudante de Análise e Desenvolvimento de Sistemas (FASUL), com experiência em suporte técnico, troubleshooting de hardware, software e conectividade, redes locais e dispositivos IP. Estou direcionando minha carreira para operações de infraestrutura e Segurança da Informação, com interesse em monitoramento, análise inicial de eventos, investigação e documentação técnica.
 
